@@ -1,4 +1,6 @@
 # Consul MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kswap-consul-mcp-c51edf13/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kswap-consul-mcp-c51edf13)
+
 
 A Model Control Protocol (MCP) server for interacting with HashiCorp Consul service discovery and service mesh. This implementation follows Anthropic's MCP specification and allows Claude to analyze your microservices architecture, create diagrams, identify issues, and provide recommendations through natural language interaction.
 
